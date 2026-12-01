@@ -26,7 +26,7 @@ class Client():
         pygame.init()
         self.width, self.height = 300, 400
         self.screen = pygame.display.set_mode((self.width, self.height))
-        pygame.display.set_caption("Крестики-нолики")
+        pygame.display.set_caption("TicTacToe")
         self.clock = pygame.time.Clock()
         self.font = pygame.font.Font(None, 72)
         self.font_small = pygame.font.Font(None, 32)
